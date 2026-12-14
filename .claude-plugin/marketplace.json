@@ -1,0 +1,13 @@
+{
+  "name": "clawd-corretea",
+  "owner": {
+    "name": "G0kut0"
+  },
+  "plugins": [
+    {
+      "name": "clawd-corretea",
+      "source": "./"
+    }
+  ],
+  "description": "Un avatar de Claude que corretea encima del cuadro de mensaje"
+}

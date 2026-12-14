@@ -1,0 +1,9 @@
+{
+  "name": "clawd-corretea",
+  "version": "0.1.0",
+  "description": "Un avatar de Claude que corretea encima del cuadro de mensaje",
+  "license": "MIT",
+  "author": {
+    "name": "G0kut0"
+  }
+}
